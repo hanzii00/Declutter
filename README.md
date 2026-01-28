@@ -167,6 +167,4 @@ Summary:
 - Some applications create empty files intentionally (like lock files)
 - Consider excluding system directories and critical folders
 
-## License
 
-Free to use and modify as needed.
